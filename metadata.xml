@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>[REP+] Ascend from Mother and Delirium</name>
+    <directory>ascendfrommotheranddelirium</directory>
+    <id>3777009821</id>
+    <description>[h1][REP+] Ascend from Mother &amp; Delirium[/h1]
+[i]Note: This is an updated, rewritten, and fully functional Repentance+ port of previous Ascent mods that were broken or abandoned by recent game updates.[/i]
+
+In vanilla Repentance, Dad's Note only starts the Ascent when picked up in its specific Mausoleum II room. Picking it up anywhere else is completely broken and does nothing!
+
+This mod fixes that, allowing you to optionally start the Ascent path to Home after defeating the final bosses of Corpse II and The Void.
+
+[h2]Features:[/h2]
+[list]
+[*] [b]Safe Spawning:[/b] Dad's Note uses smart placement to spawn on the edges/corners of the room, far away from Mother's Big Chest or Delirium's Void Trophy. You will never accidentally touch the wrong reward!
+[*] [b]Smooth Transition:[/b] Picking up the note safely triggers the light beam animation and cleanly transitions you into Mausoleum II (Ascent).
+[*] [b]Mod Config Menu Support:[/b] Change the drop chances for Mother and Delirium independently (0-100%).
+[*] [b]Bug-Proof:[/b] Completely circumvents the C++ stack crashes and softlocks that older ascent mods suffer from. Includes full safety checks for [b]R Key, Spindown Dice, Multi-phase bosses, and Multiplayer[/b]!
+[/list]
+
+[h2]Requirements:[/h2]
+[list]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3701683951]Mod Config Menu Impure[/url] (Optional, but required if you want to change the drop chances from the default 100%).
+[/list]</description>
+    <version>1.5</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Items"/>
+    <tag id="Floors"/>
+    <tag id="Bosses"/>
+    <tag id="Tweaks"/>
+</metadata>
