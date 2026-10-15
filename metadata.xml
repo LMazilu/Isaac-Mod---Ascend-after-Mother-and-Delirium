@@ -22,7 +22,7 @@ This mod fixes that, allowing you to optionally start the Ascent path to Home af
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3701683951]Mod Config Menu Impure[/url] (Optional, but required if you want to change the drop chances from the default 100%).
 [/list]</description>
-    <version>1.5</version>
+    <version>1.6</version>
     <visibility>Public</visibility>
     <tag id="Lua"/>
     <tag id="Items"/>
